@@ -1,0 +1,14 @@
+README.md
+  h_143bc94a0951f5 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "6c2fb3dd1ea031fa885a40a6ed54aba3aaf07f78",
+  "prompts": {},
+  "humans": {
+    "h_143bc94a0951f5": {
+      "author": "stock-master-zhou <32866725+stock-master-zhou@users.noreply.github.com>"
+    }
+  }
+}
